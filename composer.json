@@ -1,6 +1,6 @@
 {
     "require": {
-        "stripe/stripe-php": "^16.2",
+        "stripe/stripe-php": "^24.0",
         "symfony/translation": "^6.4",
         "cboden/ratchet": "^0.4.4",
         "paypal/paypal-server-sdk": "^0.6.1"
