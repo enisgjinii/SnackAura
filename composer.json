@@ -3,6 +3,6 @@
         "stripe/stripe-php": "^16.2",
         "symfony/translation": "^6.4",
         "cboden/ratchet": "^0.4.4",
-        "paypal/paypal-server-sdk": "^0.6.1"
+        "paypal/paypal-server-sdk": "^2.4.0"
     }
 }
